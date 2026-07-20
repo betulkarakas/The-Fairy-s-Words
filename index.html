@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>The Fairy's Words</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Main Menu Screen -->
+    <div id="main-menu" class="screen active">
+      <div class="menu-top-bar">
+        <div class="menu-diamonds">
+          <span class="diamond-icon"><img src="img/diamond.png" class="icon-diamond" alt=""></span>
+          <span id="menu-diamond-count">0</span>
+        </div>
+        <button id="btn-settings" class="menu-settings"><img src="img/setting.png" class="icon-setting" alt=""></button>
+      </div>
+      <div class="menu-middle">
+        <h1 class="menu-title">The Fairy's Words</h1>
+        <button id="btn-play" class="btn-play">OYNA</button>
+      </div>
+    </div>
+
+    <!-- Level Map Screen -->
+    <div id="screen-map" class="screen">
+      <div class="map-header">
+        <h1>The Fairy's Words</h1>
+      </div>
+      <div id="level-list"></div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="screen-game" class="screen">
+      <div class="game-header">
+        <button id="btn-back" class="btn-icon"><img src="img/back.png" class="icon-back" alt=""></button>
+        <span id="found-counter" style="display:none">0/0</span>
+        <span id="header-diamonds"><img src="img/diamond.png" class="icon-diamond-sm" alt=""> <span id="diamond-count">0</span></span>
+      </div>
+
+      <!-- Clue Area -->
+      <div id="clue-area">
+        <div id="clue-text">İpucu yükleniyor...</div>
+      </div>
+
+      <div id="puzzle-container">
+        <div id="puzzle-grid"></div>
+        <div id="found-words-bar"></div>
+      </div>
+
+      <div id="word-preview-area">
+        <div id="word-preview-text"></div>
+      </div>
+
+      <div id="wheel-container">
+        <svg id="wheel-svg"></svg>
+        <div id="wheel-letters"></div>
+        <button id="btn-shuffle" class="btn-shuffle"><img src="img/random.png" class="icon-random" alt=""></button>
+      </div>
+      <button id="btn-hint" class="btn-hint"><img src="img/hint.png" class="icon-hint" alt=""> <span id="hint-count">5</span></button>
+      <div id="hint-cost"><img src="img/diamond.png" class="icon-hint-diamond" alt=""> 20</div>
+
+      <div id="word-feedback"></div>
+    </div>
+
+  </div>
+
+  <script src="js/data/wordPool.js"></script>
+  <script src="js/data/dictionary.js"></script>
+  <script src="js/data/clues.js"></script>
+  <script src="js/data/levels.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/screens/levelMap.js"></script>
+  <script src="js/screens/gameScreen.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
